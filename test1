@@ -1,0 +1,11 @@
+ p1498 t4608 info bypassAppMgrUDP.cpp:226 BypassAppMgr Blocking UDP connection from process: firefox.exe, dest IP:2800:3f0:4005:418::2002:443, src IP 2800:486:1979:4a00:70c2:c0a6:855:15d8:49201
+2025/08/28 14:12:41.459 stAgentSvc p1498 t4608 info bypassAppMgrUDP.cpp:226 BypassAppMgr Blocking UDP connection from process: firefox.exe, dest IP:2800:3f0:4005:418::2002:443, src IP 2800:486:1979:4a00:70c2:c0a6:855:15d8:49201
+2025/08/28 14:12:42.145 stAgentSvc p1498 t4608 info bypassAppMgrUDP.cpp:226 BypassAppMgr Blocking UDP connection from process: firefox.exe, dest IP:2800:3f0:4005:418::2002:443, src IP 2800:486:1979:4a00:70c2:c0a6:855:15d8:49201
+2025/08/28 14:12:42.145 stAgentSvc p1498 t4608 info bypassAppMgrUDP.cpp:226 BypassAppMgr Blocking UDP connection from process: firefox.exe, dest IP:2800:3f0:4005:418::2002:443, src IP 2800:486:1979:4a00:70c2:c0a6:855:15d8:49201
+2025/08/28 14:12:42.198 stAgentSvc p1498 t4608 info tunnel.cpp:1014 nsTunnel DTLS [sessId 1] Tunneling flow from addr: 2800:486:1979:4a00:70c2:c0a6:855:15d8:59458, process: firefox.exe to host: www.google.com, addr: 2800:3f0:4005:401::2004:443 to nsProxy
+2025/08/28 14:12:42.199 stAgentSvc p1498 t4608 info tunnel.cpp:1014 nsTunnel DTLS [sessId 1] Tunneling flow from addr: 2800:486:1979:4a00:70c2:c0a6:855:15d8:59459, process: firefox.exe to host: www.google.com, addr: 2800:3f0:4005:401::2004:443 to nsProxy
+2025/08/28 14:12:42.214 stAgentSvc p1498 t4608 info tunnel.cpp:1014 nsTunnel DTLS [sessId 1] Tunneling flow from addr: 2800:486:1979:4a00:70c2:c0a6:855:15d8:59460, process: firefox.exe to host: www.google.com, addr: 2800:3f0:4005:401::2004:443 to nsProxy
+2025/08/28 14:12:42.254 stAgentSvc p1498 t29b4 info config.cpp:819 Config forcing updateGSLB:false
+2025/08/28 14:12:42.265 stAgentSvc p1498 t4608 info tunnel.cpp:1014 nsTunnel DTLS [sessId 1] Tunneling flow from addr: 192.168.20.117:59461, process: firefox.exe to host: github.com, addr: 140.82.112.4:443 to nsProxy
+2025/08/28 14:12:42.269 stAgentSvc p1498 t4608 info tunnel.cpp:1014 nsTunnel DTLS [sessId 1] Tunneling flow from addr: 192.168.20.117:59464, process: stagentsvc.exe to host: achecker-topaz.goskope.com, addr: 163.116.151.182:443 to nsProxy
+2025/08/28 14:12:42.314 stAgentSvc p1498 t3668 info nsHTTPClient.cpp:796 do
